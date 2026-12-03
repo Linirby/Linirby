@@ -22,5 +22,3 @@ I like to discover some other tools/languages for fun, like (Rust, Godot, Blende
 > **Email:** [linirby.contact@gmail.com](mailto:linirby.contact@gmail.com)
 >
 > **Discord:** linirby
-
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/liliowo)
