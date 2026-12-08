@@ -1,4 +1,4 @@
-# Lili :3
+# Lili
 
 *Engine / System Dev, 42 Student*
 
